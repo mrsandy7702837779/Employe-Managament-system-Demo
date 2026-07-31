@@ -1,0 +1,6 @@
+{
+  "name": "ProntoMoto Services - Employee Management System",
+  "description": "Portfolio demonstration of the ProntoMoto Services Employee Management System featuring Admin and Employee portals with complete mock data and interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
